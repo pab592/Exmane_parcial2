@@ -1,0 +1,127 @@
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    text-decoration: none;
+}
+
+/* BARRA DE NAVEGACIÓN */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.logo span {
+    color: #e84393;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+}
+
+header nav ul li {
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    font-size: 16px;
+    color: #333;
+    padding: 8px 12px;
+    border-radius: 5px;
+    background-color: #f0f0f0;
+}
+
+header nav ul li a:hover {
+    background-color: #ddd;
+}
+
+/* SECCIÓN INICIO */
+.inicio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 80vh;
+    padding: 0 8%;
+    background-color: #f8d7e9; /* Color rosa claro */
+}
+
+.inicio .texto {
+    max-width: 500px;
+}
+
+.inicio .texto h1 {
+    font-size: 50px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.inicio .texto p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.boton {
+    background-color: #333;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+}
+
+.boton:hover {
+    background-color: #e84393;
+}
+
+.inicio .imagen-principal img {
+    width: 400px;
+    height: auto;
+}
+
+/* SECCIÓN PRODUCTOS */
+.productos {
+    padding: 50px 8%;
+    background-color: #f9f9f9;
+}
+
+.productos h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 40px;
+    color: #333;
+    background-color: #e9e9e9;
+    padding: 10px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas iguales */
+    gap: 20px;
+}
+
+.item {
+    border: 1px solid #333; /* Borde negro alrededor */
+    padding: 20px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.item img {
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+}
